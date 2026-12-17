@@ -185,7 +185,7 @@ function makePuzzle(n,seed){const r=rng(seed);
 const PAL=['#ffc4a8','#b9e4c9','#c6d4ff','#ffe59a','#e7c6ff','#a8e6ef','#ffb3c7','#d9e8a0','#f5d0a9'];
 const $=i=>document.getElementById(i);
 const board=$('board');
-let popAt=-1,S=null,opts={dots:true,clash:true,hearts:false,timer:true},mode='levels',level=1,best=1,tick=null;
+let popAt=-1,S=null,opts={dots:false,clash:true,hearts:false,timer:true},mode='levels',level=1,best=1,tick=null;
 
 function sizeFor(l){return l<=5?5:l<=20?6:l<=45?7:l<=80?8:9}
 function todayKey(){const d=new Date();return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()}
